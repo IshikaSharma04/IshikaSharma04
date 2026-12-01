@@ -10,6 +10,16 @@
 
 <br/>
 
+<div align="center">
+
+<img src="assets/ishika-climbing-purple-stairs.gif"
+     width="230"
+     alt="Ishika climbing towards her goals" />
+
+<p><i>Every step takes me closer to becoming a better engineer. 💜</i></p>
+
+</div>
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=C77DFF&center=true&vCenter=true&width=800&lines=Hey%2C+I'm+Ishika+Sharma+%F0%9F%91%8B;Building+Ideas+Into+Reality+%F0%9F%9A%80;Exploring+Full-Stack+Development+%F0%9F%92%BB;Passionate+About+Technology+%26+Innovation+%E2%9C%A8;Learning.+Building.+Growing.+%F0%9F%92%9C" alt="Animated introduction" />
 
 <br/><br/>
