@@ -314,3 +314,17 @@ I'm always happy to connect with developers, exchange ideas, learn from others, 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9d4edd,50:5a189a,100:090014&height=140&section=footer" width="100%" />
 
 </div>
+
+<div align="center">
+
+<h2>💜 Keep Building, Keep Growing!</h2>
+
+<img src="assets/ishika-walking-mascot.gif"
+     width="180"
+     alt="Ishika's walking developer mascot" />
+
+<br/>
+
+<i>One commit at a time. One dream at a time. 🚀</i>
+
+</div>
