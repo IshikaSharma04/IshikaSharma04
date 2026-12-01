@@ -12,11 +12,11 @@
 
 <div align="center">
 
-<img src="./ishika-endless-climb.gif"
+<img src="./Anime%20Girl%E2%80%99s%20Endless%20Stair%20Climb.gif"
      width="200"
-     alt="Ishika climbing continuously" />
+     alt="Ishika climbing stairs" />
 
-<p><i>Every step takes me closer to my dreams. 💜</i></p>
+<p><i>Dream big. Keep climbing. Never stop growing. 💜</i></p>
 
 </div>
 
