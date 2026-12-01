@@ -12,9 +12,9 @@
 
 <div align="center">
 
-<img src="./ishika-stairs-top-right-fixed.gif"
+<img src="./ishika-climbing-banner-fixed.gif"
      width="100%"
-     alt="Ishika climbing towards the top" />
+     alt="Ishika climbing towards her dreams" />
 
 <p><i>Dream big. Keep climbing. Never stop growing. 💜</i></p>
 
