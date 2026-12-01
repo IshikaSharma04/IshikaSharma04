@@ -10,17 +10,15 @@
 
 <br/>
 
-
 <div align="center">
 
-<img src="./Anime%20Girl%20Climbing%20Purple%20Stairs%20Animation.gif"
-     width="230"
-     alt="Ishika climbing the stairs" />
+<img src="./ishika-endless-climb.gif"
+     width="200"
+     alt="Ishika climbing continuously" />
 
 <p><i>Every step takes me closer to my dreams. 💜</i></p>
 
 </div>
-
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=C77DFF&center=true&vCenter=true&width=800&lines=Hey%2C+I'm+Ishika+Sharma+%F0%9F%91%8B;Building+Ideas+Into+Reality+%F0%9F%9A%80;Exploring+Full-Stack+Development+%F0%9F%92%BB;Passionate+About+Technology+%26+Innovation+%E2%9C%A8;Learning.+Building.+Growing.+%F0%9F%92%9C" alt="Animated introduction" />
 
