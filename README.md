@@ -12,7 +12,7 @@
 
 <div align="center">
 
-<img src="assets/ishika-climbing-purple-stairs.gif"
+<img src="ishika-climbing-purple-stairs.gif"
      width="230"
      alt="Ishika climbing towards her goals" />
 
