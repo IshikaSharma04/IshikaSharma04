@@ -9,6 +9,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:240046,70:5a189a,100:9d4edd&height=240&section=header&text=ISHIKA%20SHARMA&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20DEVELOPER%20%7C%20INNOVATOR&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
 
 <br/>
+
 <div align="center">
 
 <img src="./ishika-climbs-left-to-top-right.gif"
