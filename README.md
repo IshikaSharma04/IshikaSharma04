@@ -12,11 +12,11 @@
 
 <div align="center">
 
-<img src="./ishika-climbing-up-the-stairs-final.gif"
-     width="356"
-     alt="Ishika climbing up the purple staircase" />
+<img src="./ishika-final-stair-climb.gif"
+     width="482"
+     alt="Ishika climbing the purple staircase" />
 
-<p><i>Dream big. Keep climbing. Never stop growing. 💜</i></p>
+<p><i>Every step brings me closer to my dreams. 💜</i></p>
 
 </div>
 
