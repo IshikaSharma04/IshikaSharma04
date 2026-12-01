@@ -9,14 +9,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,35:240046,70:5a189a,100:9d4edd&height=240&section=header&text=ISHIKA%20SHARMA&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20DEVELOPER%20%7C%20INNOVATOR&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
 
 <br/>
-
 <div align="center">
 
-<img src="./Anime%20Girl%E2%80%99s%20Endless%20Stair%20Climb.gif"
-     width="200"
-     alt="Ishika climbing stairs" />
+<img src="./ishika-climbs-left-to-top-right.gif"
+     width="100%"
+     alt="Ishika climbing towards her goals" />
 
-<p><i>Dream big. Keep climbing. Never stop growing. 💜</i></p>
+<p><i>Dream big. Keep climbing. The top is waiting. 💜</i></p>
 
 </div>
 
